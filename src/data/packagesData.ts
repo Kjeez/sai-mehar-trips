@@ -292,6 +292,26 @@ export const internationalPackages: Package[] = [
     ],
     note: 'Apply China Visa at Your Doorstep. We offer specialized business and tourist visas.',
   },
+  {
+    id: 'wonder-japan',
+    destination: 'japan',
+    title: 'A WEEK IN WONDER JAPAN',
+    duration: '6N/7D',
+    price: '₹1,99,999/-',
+    priceNote: 'Per Person — Fully Exciting Loaded Package',
+    image: '/images/places/japan_fuji.jpg',
+    included: ['Airfare', 'Stay', 'Sightseeing', 'Transfer', 'Visa'],
+    itinerary: [
+      { day: 'Day 1: Arrival in Tokyo', description: 'Arrive at Tokyo Airport, meet & greet, and transfer to your hotel. Evening free to explore Shinjuku or Shibuya Crossing and neon-lit streets. Overnight stay in Tokyo.' },
+      { day: 'Day 2: Tokyo City Sightseeing', description: 'Full-day Tokyo tour covering Asakusa Senso-ji Temple, Nakamise Shopping Street, Tokyo Skytree photo stop, Imperial Palace Gardens, and Odaiba waterfront.' },
+      { day: 'Day 3: Mt. Fuji & Hakone Excursion', description: 'Scenic day excursion to Mt. Fuji 5th Station (weather permitting), Lake Ashi cruise, and Hakone Ropeway views. Return to Tokyo for overnight stay.' },
+      { day: 'Day 4: Bullet Train (Shinkansen) to Kyoto', description: 'Board the iconic Shinkansen bullet train to Kyoto. Afternoon visit to Fushimi Inari Shrine’s famous red torii gates and historic Gion district. Overnight stay in Kyoto.' },
+      { day: 'Day 5: Kyoto & Arashiyama Wonders', description: 'Explore Kinkaku-ji (Golden Pavilion), Arashiyama Bamboo Grove, and Kiyomizu-dera Temple overlooking the city. Overnight stay in Kyoto.' },
+      { day: 'Day 6: Nara & Osaka Highlights', description: 'Visit Nara Deer Park and Todai-ji Temple, then transfer to Osaka to explore Osaka Castle and the vibrant Dotonbori food & shopping street. Overnight stay in Osaka.' },
+      { day: 'Day 7: Departure', description: 'After breakfast, check out and transfer to the airport for your return flight with unforgettable memories of Wonder Japan.' },
+    ],
+    note: 'FULLY EXCITING LOADED PACKAGE — Includes Airfare, Stay, Sightseeing, Transfer & Visa. Contact us to customize your itinerary in even more detail.',
+  },
 ];
 
 // ─────────────────────────────────────────────

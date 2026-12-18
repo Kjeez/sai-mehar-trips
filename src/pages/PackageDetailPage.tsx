@@ -96,6 +96,11 @@ const PackageDetailPage = () => {
       { keywords: ['manali'], img: '/images/pkg_manali.png' },
       { keywords: ['china', 'beijing', 'shanghai'], img: '/images/places/china_great_wall.png' },
       { keywords: ['china', 'shanghai', 'beijing'], img: '/images/places/china_shanghai.png' },
+      { keywords: ['japan', 'tokyo', 'kyoto', 'osaka', 'fuji'], img: '/images/places/japan_fuji.jpg' },
+      { keywords: ['japan', 'tokyo', 'kyoto', 'osaka', 'fuji'], img: '/images/places/japan_tokyo.jpg' },
+      { keywords: ['japan', 'tokyo', 'kyoto', 'osaka', 'fuji'], img: '/images/places/japan_kyoto.jpg' },
+      { keywords: ['japan', 'tokyo', 'kyoto', 'osaka', 'fuji'], img: '/images/places/japan_osaka.jpg' },
+      { keywords: ['japan', 'tokyo', 'kyoto', 'osaka', 'fuji'], img: '/images/dest_japan_1774589186858.png' },
 
       { keywords: ['baidyanath', 'deoghar'], img: '/images/places/pkg_baidyanath.png' },
       { keywords: ['somnath', 'dwarka'], img: '/images/places/pkg_somnath.png' },
@@ -174,7 +179,7 @@ const PackageDetailPage = () => {
 
             <div className="pkgdetail__meta">
               <span className="pkgdetail__meta-item"><FiCalendar size={15} /> {pkg.duration}</span>
-              <span className="pkgdetail__meta-item"><FiMapPin size={15} /> {isDomestic ? 'India' : pkg.id.includes('singapore') ? 'Singapore' : pkg.id.includes('phuket') ? 'Thailand' : pkg.id.includes('bangkok') ? 'Thailand' : pkg.id.includes('bali') ? 'Indonesia' : pkg.id.includes('maldives') ? 'Maldives' : pkg.id.includes('srilanka') ? 'Sri Lanka' : pkg.id.includes('newzealand') ? 'New Zealand' : 'International'}</span>
+              <span className="pkgdetail__meta-item"><FiMapPin size={15} /> {isDomestic ? 'India' : pkg.id.includes('singapore') ? 'Singapore' : pkg.id.includes('phuket') ? 'Thailand' : pkg.id.includes('bangkok') ? 'Thailand' : pkg.id.includes('bali') ? 'Indonesia' : pkg.id.includes('maldives') ? 'Maldives' : pkg.id.includes('srilanka') ? 'Sri Lanka' : pkg.id.includes('newzealand') ? 'New Zealand' : pkg.id.includes('japan') ? 'Japan' : pkg.id.includes('china') ? 'China' : 'International'}</span>
               <span className="pkgdetail__meta-item"><FiGlobe size={15} /> {isPilgrimage ? 'Pilgrimage Tour' : isDomestic ? 'Domestic Trip' : 'International Tour'}</span>
             </div>
 
